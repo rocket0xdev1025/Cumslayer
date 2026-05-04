@@ -1,0 +1,18 @@
+.elementor-8 .elementor-element.elementor-element-bb61f68 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+  --padding-top: 0px;
+  --padding-bottom: 0px;
+  --padding-left: 0px;
+  --padding-right: 0px;
+}
+.elementor-8 .elementor-element.elementor-element-bb61f68,
+.elementor-8 .elementor-element.elementor-element-bb61f68::before {
+  --border-transition: 0.3s;
+}
